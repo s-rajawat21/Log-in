@@ -6,7 +6,7 @@ let signup = document.querySelector('.signup');
 let change = document.querySelector('.para');
 let change2 = document.querySelector('.para2');
 
-signup.classList.add('hidden'); //signup is hidden//
+// signup.classList.add('hidden'); //signup is hidden//
 
 
 change.addEventListener('click', ()=>{
