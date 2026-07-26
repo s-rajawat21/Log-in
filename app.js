@@ -42,7 +42,7 @@ signupbox.addEventListener('change',()=>{
 
 
 
-//mesg//
+//done mesg//
 let msg = document.querySelector(".msg");
 
 msg.classList.add('hidden');
