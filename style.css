@@ -40,6 +40,10 @@
   /* padding-right: 472px; */
 }
 
+@media screen and (max-width:600px){
+    .poster{display: none;}
+}
+
 .login{
     height: 100%;
     width: 100%;
